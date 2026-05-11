@@ -1,0 +1,13 @@
+{
+  "src": [
+    "pages/SplashPage",
+    "pages/GuidePage",
+    "pages/LoginPage",
+    "pages/Index",
+    "pages/CampusInfoPage",
+    "pages/StudyPage",
+    "pages/LifePage",
+    "pages/MinePage",
+    "pages/NoticePage"
+  ]
+}
